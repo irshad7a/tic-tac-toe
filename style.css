@@ -1,0 +1,143 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@700&display=swap');
+  
+  
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    text-align: center;
+    background: linear-gradient(45deg, #2c3e50, #34495e);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tic Tac Toe Title */
+h1 {
+    font-size: 3em;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+    font-family: 'Roboto',cursive /* Stylish rounded font */
+}
+
+/* Player Turn & Result (Win/Draw) */
+#playerTurn {
+    font-size: 1.8em;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 15px; /* Rounded effect */
+    color: #ffcc00;
+    background-color: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    font-family: 'Poppins', sans-serif; /* Clean bold font */
+}
+
+/* Scoreboard Styling */
+#scoreBoard {
+    display: flex;
+    justify-content: space-around;
+    width: 300px;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#scoreBoard p {
+    margin: 0;
+}
+
+/* Game Board */
+.board {
+    display: flex;
+    flex-wrap: wrap;
+    width: 312px; /* Adjusted for border */
+    background-color: white;
+    padding: 5px;
+    border-radius: 20px; /* Soft rounded edges */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Box Styling */
+.box {
+    height: 100px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-sizing: border-box;
+    background-color: #ecf0f1;
+    border-radius: 10px; /* Rounded boxes */
+}
+
+/* Hover Effect */
+.box:hover {
+    background-color: #d5dbdb;
+    transform: scale(1.05);
+}
+
+/* Inner Grid Bold Borders */
+.box:nth-child(1),
+.box:nth-child(2),
+.box:nth-child(4),
+.box:nth-child(5),
+.box:nth-child(7),
+.box:nth-child(8) {
+    border-right: 4px solid black;
+}
+
+.box:nth-child(1),
+.box:nth-child(2),
+.box:nth-child(3),
+.box:nth-child(4),
+.box:nth-child(5),
+.box:nth-child(6) {
+    border-bottom: 4px solid black;
+}
+
+/* Restart Button */
+button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #024e1c, #55ce77);
+    color: white;
+    border: none;
+    border-radius: 30px; /* Fully curved button */
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(45deg, #55ce77, #025e1c);
+    transform: scale(1.1);
+}
+
+.board-fade-out {
+    animation: boardFadeOut 1s forwards;
+}
+
+@keyframes boardFadeOut {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+}
+
